@@ -5,10 +5,10 @@
 <h3 align="center">Tech stack</h3>
 
 <p align="center">
-  <picture><source media="(max-width: 740px)" srcset="./data-small.svg"><img src="./data.svg" width="88%" alt="Python, Pandas, NumPy, Matplotlib, SQL, Power BI, Jupyter and Scikit-learn"></picture>
-</p>
-<p align="center">
-  <picture><source media="(max-width: 740px)" srcset="./frontend-small.svg"><img src="./frontend.svg" width="88%" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Firebase, Vite and Git"></picture>
+  <picture>
+    <source media="(max-width: 740px)" srcset="./toolkit-mobile.svg">
+    <img src="./toolkit.svg" width="88%" alt="Data science — Python, Pandas, NumPy, SQL, Matplotlib, Power BI, Jupyter, Scikit-learn · Frontend — HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind, Framer Motion · Tools &amp; cloud — Git, Vite, ESLint, Axios, Firebase, Cloudinary, Vercel, discord.py">
+  </picture>
 </p>
 
 <h3 align="center">Featured projects</h3>
