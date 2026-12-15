@@ -28,5 +28,12 @@
 <p align="center">
   <a href="https://github.com/b0ndk?tab=repositories"><img src="./languages.svg" width="88%" alt="December 2026, excluding this profile. Four JavaScript projects and one each in TypeScript, Python, CSS and HTML."></a>
 </p>
-
+<p align="center">
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/b0ndk/b0ndk/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/b0ndk/b0ndk/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/b0ndk/b0ndk/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+  
+</p>
 <p align="center"><a href="https://github.com/b0ndk?tab=repositories"><sub><strong>Explore all repositories ↗</strong></sub></a></p>
