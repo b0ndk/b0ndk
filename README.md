@@ -14,15 +14,15 @@
 <h3 align="center">Featured projects</h3>
 
 <p align="center">
-  <a href="https://github.com/b0ndk/Tiba-Book-Store"><img src="./project-1.svg" width="88%" alt="Tiba Book Store — Arabic bookstore with search and cart. Next.js and Firebase."></a>
+  <a href="https://github.com/b0ndk/Tiba-Book-Store"><picture><source media="(max-width: 740px)" srcset="./tiba-book-store-mobile-card.svg"><img src="./tiba-book-store-card.svg" width="88%" alt="Tiba Book Store — Arabic bookstore with search and cart. Next.js and Firebase."></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/b0ndk/Saly"><img src="./project-2.svg" width="88%" alt="Saly — Scheduled salawat in Discord voice chats. Python and gTTS."></a>
+  <a href="https://github.com/b0ndk/Saly"><picture><source media="(max-width: 740px)" srcset="./saly-mobile-card.svg"><img src="./saly-card.svg" width="88%" alt="Saly — Scheduled salawat in Discord voice chats. Python and gTTS."></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/b0ndk/eternity"><img src="./project-3.svg" width="88%" alt="Eternity — Storefront with wishlists and checkout. React and Vite."></a>
+  <a href="https://github.com/b0ndk/eternity"><picture><source media="(max-width: 740px)" srcset="./eternity-mobile-card.svg"><img src="./eternity-card.svg" width="88%" alt="Eternity — Storefront with wishlists and checkout. React and Vite."></picture></a>
 </p>
 
 <p align="center">
