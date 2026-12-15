@@ -29,4 +29,12 @@
   <a href="https://github.com/b0ndk?tab=repositories"><img src="./languages.svg" width="88%" alt="December 2026, excluding this profile. Four JavaScript projects and one each in TypeScript, Python, CSS and HTML."></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/abozanona/pacman-contribution-graph#pac-man-preview"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/abozanona/pacman-contribution-graph/raw/main/assets/demo/pacman-dark.svg">
+    <img src="https://github.com/abozanona/pacman-contribution-graph/raw/main/assets/demo/pacman.svg" width="88%" alt="Pac-Man arcade demo on a sample contribution grid">
+  </picture></a>
+  <br><sub>🕹️ &nbsp; Midnight Arcade &nbsp; · &nbsp; Pac-Man demo</sub>
+</p>
+
 <p align="center"><a href="https://github.com/b0ndk?tab=repositories"><sub><strong>Explore all repositories ↗</strong></sub></a></p>
