@@ -1,41 +1,24 @@
-<img src="./signal.png" width="100%" alt="b0ndk — Data Science and Frontend">
+<img src="./midnight.png" width="100%" alt="b0ndk — Data Science and Frontend. A hamster in sunglasses working at two monitors.">
 
-I build storefronts with **React and Next.js**. The part I like exploring with **Python** is what happens after a redesign. Did checkout get easier, or did the audience change?
+<img src="./console.svg" width="100%" alt="I explore datasets with Python and SQL, build storefronts with React and Next.js and automate voice reminders.">
 
-### Data science
-
-In this **simulated checkout experiment**, A leads overall. B leads on both desktop and mobile.
-
-<img src="./conversion.png" width="100%" alt="Checkout conversion for A vs B. Overall 21% vs 14%, desktop 25% vs 30%, mobile 5% vs 10%.">
-
-Desktop visitors converted more often. They made up **80% of A’s traffic** and only **20% of B’s**. With an even split of desktop and mobile traffic for both designs, B leads **20% to 15%**.
-
-<details>
-<summary><strong>Reproduce the comparison in Python</strong></summary>
-
-This reversal is called **Simpson’s paradox**. Each pair below gives the number of completed orders and checkout visits in the simulated data.
-
-```python
-visits = {
-    "A": {"desktop": (200, 800), "mobile": (10, 200)},
-    "B": {"desktop": (60, 200), "mobile": (80, 800)},
-}
-
-for design, devices in visits.items():
-    orders, sessions = zip(*devices.values())
-    observed = sum(orders) / sum(sessions)
-    rates = [paid / total for paid, total in devices.values()]
-    equal_mix = sum(rates) / len(rates)
-    print(f"{design}   observed {observed:.0%}   equal mix {equal_mix:.0%}")
-```
-
-</details>
-
-### Frontend
+<h3 align="center">Tech stack</h3>
 
 <p align="center">
-  <a href="https://github.com/b0ndk/Tiba-Book-Store"><img src="./tiba.png" width="49%" alt="Tiba Book Store — Arabic bookstore built with Next.js and Firebase"></a>
-  <a href="https://github.com/b0ndk/eternity"><img src="./eternity.png" width="49%" alt="Eternity — React and Vite storefront with a wishlist and checkout"></a>
+  <picture><source media="(max-width: 740px)" srcset="./data-small.svg"><img src="./data.svg" width="100%" alt="Python, Pandas, NumPy, Matplotlib, SQL, Power BI, Jupyter and Scikit-learn"></picture>
+</p>
+<p align="center">
+  <picture><source media="(max-width: 740px)" srcset="./frontend-small.svg"><img src="./frontend.svg" width="100%" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Firebase, Vite and Git"></picture>
 </p>
 
-<p align="right"><a href="https://github.com/b0ndk?tab=repositories">All repositories →</a></p>
+<h3 align="center">Featured projects</h3>
+
+<a href="https://github.com/b0ndk/Tiba-Book-Store"><img src="./project-1.svg" width="100%" alt="Tiba Book Store — Arabic bookstore with search and cart. Next.js and Firebase."></a>
+
+<a href="https://github.com/b0ndk/Saly"><img src="./project-2.svg" width="100%" alt="Saly — Scheduled salawat in Discord voice chats. Python and gTTS."></a>
+
+<a href="https://github.com/b0ndk/eternity"><img src="./project-3.svg" width="100%" alt="Eternity — Storefront with wishlists and checkout. React and Vite."></a>
+
+<a href="https://github.com/b0ndk?tab=repositories"><img src="./languages.svg" width="100%" alt="December 2026, excluding this profile. Four JavaScript projects and one each in TypeScript, Python, CSS and HTML."></a>
+
+<p align="center"><a href="https://github.com/b0ndk?tab=repositories"><strong>Explore all repositories ↗</strong></a></p>
