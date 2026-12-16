@@ -30,11 +30,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/abozanona/pacman-contribution-graph#pac-man-preview"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/abozanona/pacman-contribution-graph/raw/main/assets/demo/pacman-dark.svg">
-    <img src="https://github.com/abozanona/pacman-contribution-graph/raw/main/assets/demo/pacman.svg" width="88%" alt="Pac-Man arcade demo on a sample contribution grid">
-  </picture></a>
-  <br><sub>🕹️ &nbsp; Midnight Arcade &nbsp; · &nbsp; Pac-Man demo</sub>
+  <a href="https://github.com/b0ndk#year-list-container"><img src="https://raw.githubusercontent.com/b0ndk/b0ndk/activity/activity.svg" width="88%" alt="Bondok's GitHub activity, active days and longest streak, with a hamster collecting the daily contribution dots."></a>
 </p>
 
 <p align="center"><a href="https://github.com/b0ndk?tab=repositories"><sub><strong>Explore all repositories ↗</strong></sub></a></p>
+
+<p align="center">
+  <img src="./goodnight.svg" width="88%" alt="Thanks for stopping by. The hamster closes the laptop under a crescent moon.">
+</p>
