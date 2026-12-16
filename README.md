@@ -30,7 +30,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/b0ndk#year-list-container"><img src="https://raw.githubusercontent.com/b0ndk/b0ndk/activity/activity.svg" width="88%" alt="Bondok's GitHub activity, active days and longest streak, with a hamster collecting the daily contribution dots."></a>
+  <a href="https://github.com/b0ndk#year-list-container"><img src="https://raw.githubusercontent.com/b0ndk/b0ndk/activity/activity.svg?v=calendar" width="88%" alt="Bondok's GitHub contribution calendar with a hamster collecting the daily dots."></a>
 </p>
 
 <p align="center"><a href="https://github.com/b0ndk?tab=repositories"><sub><strong>Explore all repositories ↗</strong></sub></a></p>
