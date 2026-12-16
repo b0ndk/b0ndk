@@ -1,0 +1,42 @@
+name: Midnight activity
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['activity.py', '.github/workflows/midnight.yml']
+
+permissions:
+  contents: write
+concurrency:
+  group: midnight-calendar
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'b0ndk/b0ndk' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Read public contributions and render the activity card
+        run: |
+          cd "$RUNNER_TEMP"
+          python3 "$GITHUB_WORKSPACE/activity.py"
+      - name: Update only the artwork branch
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin activity > /dev/null; then
+            git fetch --depth=1 origin refs/heads/activity
+            git switch -c activity FETCH_HEAD
+          else
+            git switch --orphan activity
+          fi
+          cp "$RUNNER_TEMP/activity.svg" activity.svg
+          git add -- activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public contribution calendar'
+          git push origin HEAD:refs/heads/activity
